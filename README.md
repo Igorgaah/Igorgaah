@@ -180,14 +180,17 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=igorgaah&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=05070d&title_color=38bdf8&icon_color=1e90ff&text_color=bae6fd"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igorgaah&layout=compact&hide_border=true&bg_color=05070d&title_color=38bdf8&text_color=bae6fd"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/stats-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/stats.svg">
+<img alt="Registro do caçador e linguagens mais usadas" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/stats-dark.svg">
+</picture>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=igorgaah&hide_border=true&background=05070d&ring=38bdf8&fire=1e90ff&currStreak=7dd3fc&currStreakLabel=38bdf8&sideNums=e0f2fe&sideLabels=7dd3fc&dates=60a5fa&stroke=0b1e3f"/>
+<img src="https://streak-stats.demolab.com?user=igorgaah&hide_border=true&background=05070d&ring=38bdf8&fire=1e90ff&currStreakNum=e0f2fe&currStreakLabel=38bdf8&sideNums=e0f2fe&sideLabels=7dd3fc&dates=60a5fa&stroke=0b1e3f"/>
 
 </div>
 
