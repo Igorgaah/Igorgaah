@@ -31,30 +31,15 @@
 
 ## 🟪 Janela de Status
 
-```
-╔══════════════════════════════════════════════════════╗
-║                      [ STATUS ]                      ║
-╠══════════════════════════════════════════════════════╣
-║ NOME    : Igor Rafael Marcelo Morais                 ║
-║ CLASSE  : Full Stack Developer                       ║
-║ TÍTULO  : Arquiteto de Microsserviços                ║
-║ GUILDA  : UNIFEI · Engenharia da Computação          ║
-║ BASE    : Itajubá, MG · Brasil                       ║
-║ RANK    : Em ascensão ▲                              ║
-╠══════════════════════════════════════════════════════╣
-║ FOR   █████████████████░░░   85                      ║
-║ AGI   ████████████████░░░░   80                      ║
-║ INT   █████████████████░░░   85                      ║
-║ VIT   ████████████████░░░░   80                      ║
-║ PER   ███████████████░░░░░   75                      ║
-║                                                      ║
-║ FOR  Backend      PHP · Laravel · Node · .NET        ║
-║ AGI  Frontend     React · Next · Angular · TS        ║
-║ INT  Arquitetura  Microsserviços · APIs REST         ║
-║ VIT  Dados        MySQL · PostgreSQL · MongoDB       ║
-║ PER  DevOps       Docker · Linux · Git               ║
-╚══════════════════════════════════════════════════════╝
-```
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status.svg">
+<img alt="Janela de status: nome, classe, título, guilda, base, nível, rank e atributos" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status-dark.svg">
+</picture>
+
+</div>
 
 ---
 
