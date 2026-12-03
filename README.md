@@ -194,9 +194,9 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output/asteroids-dark.svg">
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output/asteroids.svg">
-<img alt="github contribution grid asteroids animation" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output/asteroids-dark.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/dungeon-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/dungeon.svg">
+<img alt="Dungeon de contribuições: um caçador limpa o gráfico de contribuições, sobe de nível e transforma os monstros em sombras" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/dungeon-dark.svg">
 </picture>
 
 </div>
