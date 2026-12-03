@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,50:0b1e3f,100:1e90ff&height=220&section=header&text=IGOR%20RAFAEL&fontSize=56&fontColor=e0f2fe&fontAlignY=36&desc=%5B%20JOGADOR%20%5D%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20UNIFEI&descColor=7dd3fc&descAlignY=58&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:1a0533,100:7c3aed&height=220&section=header&text=IGOR%20RAFAEL&fontSize=56&fontColor=f5f3ff&fontAlignY=36&desc=%5B%20JOGADOR%20%5D%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20UNIFEI&descColor=c084fc&descAlignY=58&animation=twinkling" />
 
 </div>
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=%5BSISTEMA%5D+Voc%C3%AA+foi+escolhido+como+Jogador.;Daily+Quest%3A+commit+%E2%86%92+test+%E2%86%92+deploy;Level+up+atrav%C3%A9s+de+c%C3%B3digo+limpo+%E2%9A%A1;ARISE.)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&pause=1200&color=A259FF&center=true&vCenter=true&width=700&lines=%5BSISTEMA%5D+Voc%C3%AA+foi+escolhido+como+Jogador.;Daily+Quest%3A+commit+%E2%86%92+test+%E2%86%92+deploy;Level+up+atrav%C3%A9s+de+c%C3%B3digo+limpo+%E2%9A%A1;ARISE.)
 
 </div>
 
@@ -18,18 +18,18 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfólio-0b1e3f?style=for-the-badge&logoColor=white)](https://igorrafaeldev.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1e90ff?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igorrafaelmmorais/)
-[![GitHub](https://img.shields.io/badge/GitHub-05070d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/igorgaah)
-[![Gmail](https://img.shields.io/badge/Gmail-1e90ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igorgaah@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-0b1e3f?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/srmustecho)
-[![Instagram](https://img.shields.io/badge/Instagram-1e90ff?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/igorrafaelmorais/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfólio-1a0533?style=for-the-badge&logoColor=white)](https://igorrafaeldev.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igorrafaelmmorais/)
+[![GitHub](https://img.shields.io/badge/GitHub-0a0a0f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/igorgaah)
+[![Gmail](https://img.shields.io/badge/Gmail-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igorgaah@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-1a0533?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/srmustecho)
+[![Instagram](https://img.shields.io/badge/Instagram-7c3aed?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/igorrafaelmorais/)
 
 </div>
 
 ---
 
-## 🟦 Janela de Status
+## 🟪 Janela de Status
 
 ```
 ╔══════════════════════════════════════════════════════╗
@@ -62,14 +62,14 @@
 
 > Equipadas no dia a dia — prontas para qualquer Gate 👇
 
-![PHP](https://img.shields.io/badge/PHP-0b1e3f?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-1e90ff?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0b1e3f?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e90ff?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1e3f?style=flat-square&logo=javascript&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-1e90ff?style=flat-square&logo=bootstrap&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0b1e3f?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-1e90ff?style=flat-square&logo=git&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-1a0533?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-7c3aed?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1a0533?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7c3aed?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a0533?style=flat-square&logo=javascript&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7c3aed?style=flat-square&logo=bootstrap&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1a0533?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7c3aed?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -81,13 +81,13 @@
 
 | 🗡️ Armas · Frontend | 📖 Grimórios · Backend | 💎 Relíquias · Dados | 🛡️ Artefatos · DevOps |
 |:---:|:---:|:---:|:---:|
-| ![React](https://img.shields.io/badge/React-05070d?style=flat-square&logo=react&logoColor=38bdf8) | ![Node.js](https://img.shields.io/badge/Node.js-05070d?style=flat-square&logo=node.js&logoColor=38bdf8) | ![MySQL](https://img.shields.io/badge/MySQL-05070d?style=flat-square&logo=mysql&logoColor=38bdf8) | ![Docker](https://img.shields.io/badge/Docker-05070d?style=flat-square&logo=docker&logoColor=38bdf8) |
-| ![Next.js](https://img.shields.io/badge/Next.js-05070d?style=flat-square&logo=next.js&logoColor=38bdf8) | ![PHP](https://img.shields.io/badge/PHP-05070d?style=flat-square&logo=php&logoColor=38bdf8) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05070d?style=flat-square&logo=postgresql&logoColor=38bdf8) | ![Linux](https://img.shields.io/badge/Linux-05070d?style=flat-square&logo=linux&logoColor=38bdf8) |
-| ![Angular](https://img.shields.io/badge/Angular-05070d?style=flat-square&logo=angular&logoColor=38bdf8) | ![NestJS](https://img.shields.io/badge/NestJS-05070d?style=flat-square&logo=nestjs&logoColor=38bdf8) | ![MongoDB](https://img.shields.io/badge/MongoDB-05070d?style=flat-square&logo=mongodb&logoColor=38bdf8) | ![Git](https://img.shields.io/badge/Git-05070d?style=flat-square&logo=git&logoColor=38bdf8) |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-05070d?style=flat-square&logo=typescript&logoColor=38bdf8) | ![Python](https://img.shields.io/badge/Python-05070d?style=flat-square&logo=python&logoColor=38bdf8) | | |
-| ![Bootstrap](https://img.shields.io/badge/Bootstrap-05070d?style=flat-square&logo=bootstrap&logoColor=38bdf8) | ![C++](https://img.shields.io/badge/C++-05070d?style=flat-square&logo=cplusplus&logoColor=38bdf8) | | |
-| | ![C#/.NET](https://img.shields.io/badge/C%23%2F.NET-05070d?style=flat-square&logo=dotnet&logoColor=38bdf8) | | |
-| | ![Laravel](https://img.shields.io/badge/Laravel-05070d?style=flat-square&logo=laravel&logoColor=38bdf8) | | |
+| ![React](https://img.shields.io/badge/React-0a0a0f?style=flat-square&logo=react&logoColor=a259ff) | ![Node.js](https://img.shields.io/badge/Node.js-0a0a0f?style=flat-square&logo=node.js&logoColor=a259ff) | ![MySQL](https://img.shields.io/badge/MySQL-0a0a0f?style=flat-square&logo=mysql&logoColor=a259ff) | ![Docker](https://img.shields.io/badge/Docker-0a0a0f?style=flat-square&logo=docker&logoColor=a259ff) |
+| ![Next.js](https://img.shields.io/badge/Next.js-0a0a0f?style=flat-square&logo=next.js&logoColor=a259ff) | ![PHP](https://img.shields.io/badge/PHP-0a0a0f?style=flat-square&logo=php&logoColor=a259ff) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0f?style=flat-square&logo=postgresql&logoColor=a259ff) | ![Linux](https://img.shields.io/badge/Linux-0a0a0f?style=flat-square&logo=linux&logoColor=a259ff) |
+| ![Angular](https://img.shields.io/badge/Angular-0a0a0f?style=flat-square&logo=angular&logoColor=a259ff) | ![NestJS](https://img.shields.io/badge/NestJS-0a0a0f?style=flat-square&logo=nestjs&logoColor=a259ff) | ![MongoDB](https://img.shields.io/badge/MongoDB-0a0a0f?style=flat-square&logo=mongodb&logoColor=a259ff) | ![Git](https://img.shields.io/badge/Git-0a0a0f?style=flat-square&logo=git&logoColor=a259ff) |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0f?style=flat-square&logo=typescript&logoColor=a259ff) | ![Python](https://img.shields.io/badge/Python-0a0a0f?style=flat-square&logo=python&logoColor=a259ff) | | |
+| ![Bootstrap](https://img.shields.io/badge/Bootstrap-0a0a0f?style=flat-square&logo=bootstrap&logoColor=a259ff) | ![C++](https://img.shields.io/badge/C++-0a0a0f?style=flat-square&logo=cplusplus&logoColor=a259ff) | | |
+| | ![C#/.NET](https://img.shields.io/badge/C%23%2F.NET-0a0a0f?style=flat-square&logo=dotnet&logoColor=a259ff) | | |
+| | ![Laravel](https://img.shields.io/badge/Laravel-0a0a0f?style=flat-square&logo=laravel&logoColor=a259ff) | | |
 
 </div>
 
@@ -96,7 +96,7 @@
 ## 🌀 Dungeons Concluídas
 
 <details>
-<summary><b>🔷 [GATE] Honeywell — Front-End & Microsserviços</b></summary>
+<summary><b>🟣 [GATE] Honeywell — Front-End & Microsserviços</b></summary>
 <br>
 
 **Recompensas obtidas:**
@@ -111,7 +111,7 @@
 </details>
 
 <details>
-<summary><b>🔷 [GATE] Comprovei by NsTech — Back-End</b></summary>
+<summary><b>🟣 [GATE] Comprovei by NsTech — Back-End</b></summary>
 <br>
 
 **Recompensas obtidas:**
@@ -123,7 +123,7 @@
 </details>
 
 <details>
-<summary><b>🔷 [GATE] Equipe Digital — Full Stack</b></summary>
+<summary><b>🟣 [GATE] Equipe Digital — Full Stack</b></summary>
 <br>
 
 **Recompensas obtidas:**
@@ -137,7 +137,7 @@
 </details>
 
 <details>
-<summary><b>🔷 [GATE] UNIFEI — Dev Institucional</b></summary>
+<summary><b>🟣 [GATE] UNIFEI — Dev Institucional</b></summary>
 <br>
 
 **Recompensas obtidas:**
@@ -190,7 +190,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=igorgaah&hide_border=true&background=05070d&ring=38bdf8&fire=1e90ff&currStreakNum=e0f2fe&currStreakLabel=38bdf8&sideNums=e0f2fe&sideLabels=7dd3fc&dates=60a5fa&stroke=0b1e3f"/>
+<img src="https://streak-stats.demolab.com?user=igorgaah&hide_border=true&background=0a0a0f&ring=a259ff&fire=7c3aed&currStreakNum=f5f3ff&currStreakLabel=a259ff&sideNums=f5f3ff&sideLabels=c084fc&dates=8b5cf6&stroke=1a0533"/>
 
 </div>
 
@@ -208,12 +208,12 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=igorgaah&style=flat-square&color=1e90ff&label=HUNTERS+QUE+PASSARAM+AQUI)
+![Profile Views](https://komarev.com/ghpvc/?username=igorgaah&style=flat-square&color=7c3aed&label=HUNTERS+QUE+PASSARAM+AQUI)
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e90ff,50:0b1e3f,100:05070d&height=120&section=footer&text=ARISE.&fontSize=30&fontColor=e0f2fe&fontAlignY=70" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1a0533,100:0a0a0f&height=120&section=footer&text=ARISE.&fontSize=30&fontColor=f5f3ff&fontAlignY=70" />
 
 </div>
