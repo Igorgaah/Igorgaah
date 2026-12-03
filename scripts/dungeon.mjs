@@ -56,36 +56,36 @@ function demoWeeks() {
 // ---------- themes ----------
 const THEMES = {
   dark: {
-    bg: "#05070d",
-    empty: "#0f1524",
-    monster: ["", "#0e3a5f", "#1565a8", "#1e90ff", "#7dd3fc"],
-    shadow: ["", "#2a1a4f", "#3b2370", "#5b34a8", "#8b5cf6"],
+    bg: "#0a0a0f",
+    empty: "#16161f",
+    monster: ["", "#3b1d6e", "#5b21b6", "#7c3aed", "#a259ff"],
+    shadow: ["", "#1f1430", "#2a1a40", "#382057", "#4a2a75"],
     mEye: "#f87171",
-    sEye: "#38bdf8",
+    sEye: "#d8b4fe",
     flash: "#ffffff",
-    hud: "#38bdf8",
-    text: "#bae6fd",
-    dim: "#1e3a5f",
-    ground: "#1e3a5f",
-    gate: "#1e90ff",
+    hud: "#a259ff",
+    text: "#e9d5ff",
+    dim: "#2a1a40",
+    ground: "#3b2160",
+    gate: "#7c3aed",
     gold: "#facc15",
-    rank: "#c084fc",
+    rank: "#e879f9",
   },
   light: {
-    bg: "#f8fafc",
-    empty: "#e2e8f0",
-    monster: ["", "#bfdbfe", "#60a5fa", "#2563eb", "#1e3a8a"],
-    shadow: ["", "#ddd6fe", "#a78bfa", "#7c3aed", "#4c1d95"],
+    bg: "#ffffff",
+    empty: "#ebedf0",
+    monster: ["", "#e9d5ff", "#c084fc", "#a259ff", "#7c3aed"],
+    shadow: ["", "#d4d4d8", "#a1a1aa", "#52525b", "#18181b"],
     mEye: "#dc2626",
-    sEye: "#0ea5e9",
-    flash: "#0f172a",
-    hud: "#1d4ed8",
-    text: "#1e3a8a",
-    dim: "#cbd5e1",
-    ground: "#94a3b8",
-    gate: "#2563eb",
+    sEye: "#a259ff",
+    flash: "#0f0f14",
+    hud: "#7c3aed",
+    text: "#4c1d95",
+    dim: "#ede9fe",
+    ground: "#c4b5fd",
+    gate: "#7c3aed",
     gold: "#ca8a04",
-    rank: "#7c3aed",
+    rank: "#a21caf",
   },
 };
 
@@ -103,7 +103,7 @@ const HERO = [
 ];
 const LEGS_A = ["...cc.cc..", "...cc.cc..", "..bb..bb.."];
 const LEGS_B = ["...cccc...", "..cc..cc..", ".bb....bb."];
-const HERO_COLORS = { h: "#1e293b", s: "#e7c3a0", e: "#38bdf8", p: "#7c3aed", c: "#334155", k: "#94a3b8", b: "#7dd3fc" };
+const HERO_COLORS = { h: "#1c1626", s: "#e7c3a0", e: "#d8b4fe", p: "#7c3aed", c: "#2e2a3a", k: "#94a3b8", b: "#c4b5fd" };
 const BOOT = "#0f172a";
 
 const BOSS = [
@@ -303,7 +303,7 @@ function build({ weeks, total }, theme) {
       const S = T.shadow[L];
       css.push(`.m${c}_${L}{animation:m${c}_${L} ${D}s linear infinite}@keyframes m${c}_${L}{0%{fill:${M}}${P(h)}{fill:${M}}${P(h + 0.01)}{fill:${T.flash}}${P(h + 0.09)}{fill:${S}}${P(tReset)}{fill:${S}}${P(tReset + 0.01)}{fill:${M}}100%{fill:${M}}}`);
     }
-    css.push(`.e${c}{animation:e${c} ${D}s linear infinite}@keyframes e${c}{0%{fill:${T.mEye}}${P(h)}{fill:${T.mEye}}${P(h + 0.09)}{fill:${T.sEye}}${P(tArise)}{fill:${T.sEye}}${P(tArise + 0.25)}{fill:#e0f2fe}${P(tArise + 1.2)}{fill:${T.sEye}}${P(tReset)}{fill:${T.sEye}}${P(tReset + 0.01)}{fill:${T.mEye}}100%{fill:${T.mEye}}}`);
+    css.push(`.e${c}{animation:e${c} ${D}s linear infinite}@keyframes e${c}{0%{fill:${T.mEye}}${P(h)}{fill:${T.mEye}}${P(h + 0.09)}{fill:${T.sEye}}${P(tArise)}{fill:${T.sEye}}${P(tArise + 0.25)}{fill:#faf5ff}${P(tArise + 1.2)}{fill:${T.sEye}}${P(tReset)}{fill:${T.sEye}}${P(tReset + 0.01)}{fill:${T.mEye}}100%{fill:${T.mEye}}}`);
   });
 
   // ---------- gate (arena) ----------
