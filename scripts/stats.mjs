@@ -73,8 +73,8 @@ function demoStats() {
 
 // ---------- themes ----------
 const THEMES = {
-  dark: { bg: "#05070d", panel: "#0a1020", border: "#1e90ff", hud: "#38bdf8", text: "#bae6fd", value: "#e0f2fe", dim: "#1e3a5f", rank: "#c084fc" },
-  light: { bg: "#f8fafc", panel: "#ffffff", border: "#2563eb", hud: "#1d4ed8", text: "#1e3a8a", value: "#0f172a", dim: "#cbd5e1", rank: "#7c3aed" },
+  dark: { bg: "#0a0a0f", panel: "#0d0a14", border: "#7c3aed", hud: "#a259ff", text: "#e9d5ff", value: "#faf5ff", dim: "#2a1a40", rank: "#e879f9" },
+  light: { bg: "#ffffff", panel: "#ffffff", border: "#7c3aed", hud: "#6d28d9", text: "#4c1d95", value: "#18181b", dim: "#ede9fe", rank: "#a21caf" },
 };
 
 const RANKS = [["E", 0], ["D", 50], ["C", 200], ["B", 500], ["A", 1000], ["S", 2000]];
