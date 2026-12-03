@@ -10,6 +10,24 @@ const rest = args.filter((a) => a !== "--demo");
 const user = demo ? "demo" : rest[0];
 const outDir = (demo ? rest[0] : rest[1]) || "dist";
 
+// ---------- status window (edit freely) ----------
+const STATUS = {
+  info: [
+    ["NOME", "Igor Rafael Marcelo Morais"],
+    ["CLASSE", "Full Stack Developer"],
+    ["TÍTULO", "Arquiteto de Microsserviços"],
+    ["GUILDA", "UNIFEI · Eng. da Computação"],
+    ["BASE", "Itajubá, MG · Brasil"],
+  ],
+  attrs: [
+    ["FOR", 85, "Backend", "PHP · Laravel · Node · .NET"],
+    ["AGI", 80, "Frontend", "React · Next · Angular · TS"],
+    ["INT", 85, "Arquitetura", "Microsserviços · APIs REST"],
+    ["VIT", 80, "Dados", "MySQL · PostgreSQL · MongoDB"],
+    ["PER", 75, "DevOps", "Docker · Linux · Git"],
+  ],
+};
+
 // languages that would distort the affinity chart (huge files, not hand-written code)
 const EXCLUDE = new Set(["Jupyter Notebook"]);
 
@@ -155,10 +173,68 @@ function build(s, theme) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><title>Registro do caçador e afinidade elemental</title><style>${css.join("")}</style>${out.join("")}</svg>`;
 }
 
+function buildStatus(s, theme) {
+  const T = THEMES[theme];
+  const W = 600;
+  const H = 300;
+  const out = [];
+  const css = [
+    `text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}`,
+    `.in{opacity:0;animation:in .5s ease-out forwards}@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}`,
+    `.bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:grow 1.1s ease-out forwards}@keyframes grow{to{transform:scaleX(1)}}`,
+    `.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}`,
+  ];
+  out.push(
+    `<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>` +
+      `<linearGradient id="ab" x1="0" x2="1"><stop offset="0" stop-color="${T.border}"/><stop offset="1" stop-color="${T.hud}"/></linearGradient></defs>`
+  );
+  out.push(`<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="${T.panel}" stroke="${T.border}" stroke-opacity=".55"/>`);
+  out.push(`<rect class="pulse" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="none" stroke="${T.border}" stroke-width="1.2" filter="url(#g)" opacity=".6"/>`);
+  out.push(`<text x="${W / 2}" y="26" text-anchor="middle" fill="${T.hud}" font-size="13" font-weight="700" letter-spacing="4">[ STATUS ]</text>`);
+  out.push(`<line x1="16" y1="38" x2="${W - 16}" y2="38" stroke="${T.border}" stroke-opacity=".35"/>`);
+
+  // info rows
+  STATUS.info.forEach(([label, val], i) => {
+    const y = 62 + i * 19;
+    out.push(`<g class="in" style="animation-delay:${f(0.07 * i)}s"><text x="24" y="${y}" fill="${T.hud}" font-size="11" letter-spacing="1">${esc(label)}</text><text x="96" y="${y}" fill="${T.value}" font-size="11.5">${esc(val)}</text></g>`);
+  });
+
+  // level + rank block
+  const bx = W - 120;
+  out.push(`<rect x="${bx}" y="50" width="96" height="88" rx="6" fill="none" stroke="${T.rank}" stroke-opacity=".6" class="pulse"/>`);
+  out.push(`<text x="${bx + 48}" y="68" text-anchor="middle" fill="${T.hud}" font-size="8" letter-spacing="2">NÍVEL</text>`);
+  out.push(`<text x="${bx + 48}" y="100" text-anchor="middle" fill="${T.value}" font-size="30" font-weight="800"${theme === "dark" ? ` filter="url(#g)"` : ""}>${levelOf(s.total)}</text>`);
+  out.push(`<text x="${bx + 48}" y="126" text-anchor="middle" fill="${T.rank}" font-size="11" font-weight="700" letter-spacing="2">RANK ${rankOf(s.total)}</text>`);
+
+  out.push(`<line x1="16" y1="158" x2="${W - 16}" y2="158" stroke="${T.border}" stroke-opacity=".35"/>`);
+
+  // attributes
+  const barX = 66;
+  const barW = 150;
+  STATUS.attrs.forEach(([key, val, area, skills], i) => {
+    const y = 184 + i * 22;
+    out.push(
+      `<g class="in" style="animation-delay:${f(0.35 + 0.07 * i)}s">` +
+        `<text x="24" y="${y + 4}" fill="${T.hud}" font-size="11" font-weight="700" letter-spacing="1">${esc(key)}</text>` +
+        `<rect x="${barX}" y="${y - 4}" width="${barW}" height="8" rx="4" fill="${T.dim}"/>` +
+        `<rect class="bar" style="animation-delay:${f(0.5 + 0.08 * i)}s" x="${barX}" y="${y - 4}" width="${f((barW * val) / 100)}" height="8" rx="4" fill="url(#ab)"/>` +
+        `<text x="${barX + barW + 26}" y="${y + 4}" text-anchor="end" fill="${T.value}" font-size="11" font-weight="700">${val}</text>` +
+        `<text x="${barX + barW + 40}" y="${y + 4}" fill="${T.hud}" font-size="10.5">${esc(area)}</text>` +
+        `<text x="${barX + barW + 124}" y="${y + 4}" fill="${T.text}" font-size="10.5">${esc(skills)}</text>` +
+        `</g>`
+    );
+  });
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><title>Janela de status</title><style>${css.join("")}</style>${out.join("")}</svg>`;
+}
+
 const data = demo ? demoStats() : await fetchStats(user);
 mkdirSync(outDir, { recursive: true });
 for (const theme of ["light", "dark"]) {
   const name = theme === "dark" ? "stats-dark.svg" : "stats.svg";
   writeFileSync(`${outDir}/${name}`, build(data, theme));
   console.log(`wrote ${outDir}/${name}`);
+  const sname = theme === "dark" ? "status-dark.svg" : "status.svg";
+  writeFileSync(`${outDir}/${sname}`, buildStatus(data, theme));
+  console.log(`wrote ${outDir}/${sname}`);
 }
