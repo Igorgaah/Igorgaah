@@ -10,6 +10,9 @@ const rest = args.filter((a) => a !== "--demo");
 const user = demo ? "demo" : rest[0];
 const outDir = (demo ? rest[0] : rest[1]) || "dist";
 
+// languages that would distort the affinity chart (huge files, not hand-written code)
+const EXCLUDE = new Set(["Jupyter Notebook"]);
+
 // ---------- data ----------
 async function fetchStats(login) {
   const token = process.env.GITHUB_TOKEN;
@@ -34,6 +37,7 @@ async function fetchStats(login) {
   for (const r of u.repositories.nodes) {
     stars += r.stargazerCount;
     for (const e of r.languages.edges) {
+      if (EXCLUDE.has(e.node.name)) continue;
       const cur = langs.get(e.node.name) || { name: e.node.name, color: e.node.color, size: 0 };
       cur.size += e.size;
       langs.set(e.node.name, cur);
