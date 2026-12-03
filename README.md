@@ -36,7 +36,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status.svg">
-<img alt="Janela de status: nome, classe, título, guilda, base, nível, rank e atributos" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status-dark.svg">
+<img width="520" alt="Janela de status: nome, classe, título, guilda, base, nível, rank e atributos" src="https://raw.githubusercontent.com/Igorgaah/Igorgaah/output-dungeon/status-dark.svg">
 </picture>
 
 </div>
