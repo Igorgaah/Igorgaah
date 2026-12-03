@@ -15,7 +15,7 @@ const STATUS = {
   info: [
     ["NOME", "Igor Rafael Marcelo Morais"],
     ["CLASSE", "Full Stack Developer"],
-    ["TÍTULO", "Arquiteto de Microsserviços"],
+    ["TÍTULO", "Desenvolvedor FullStack"],
     ["GUILDA", "UNIFEI · Eng. da Computação"],
     ["BASE", "Itajubá, MG · Brasil"],
   ],
